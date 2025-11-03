@@ -1,7 +1,7 @@
-# MY-PRODUCT-NAME
+# Axon Ivy test Connector
 
-[![CI Build](https://github.com/axonivy-market/REPO-NAME/actions/workflows/ci.yml/badge.svg)](https://github.com/axonivy-market/REPO-NAME/actions/workflows/ci.yml)
+[![CI Build](https://github.com/axonivy-market/axon-test-connector/actions/workflows/ci.yml/badge.svg)](https://github.com/axonivy-market/axon-test-connector/actions/workflows/ci.yml)
 
 "YOUR SHORT DESCRIPTION GOES HERE"
 
-Read our [documentation](MY-PRODUCT-NAME-product/README.md).
+Read our [documentation](axon-test-connector-product/README.md).
